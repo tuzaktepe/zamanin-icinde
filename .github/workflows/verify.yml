@@ -1,0 +1,50 @@
+name: Verify
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      TZ: Europe/Istanbul
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@6044e13b5dc448c55e2357c09f80417699197238 # v6.2.0
+        with:
+          node-version: 24.13.1
+          package-manager-cache: false
+      - name: Check tracked file policy and Gradle pins
+        run: node scripts/check-public-files.mjs
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - name: Web production build and all Node tests
+        run: npm test
+      - name: Check dependency inventory
+        run: node scripts/license-inventory.mjs --check
+      - name: Build mobile bundle and sync Android
+        run: npm run android:sync
+      - name: Check Android debug variant
+        working-directory: android
+        run: |
+          export JAVA_HOME="$JAVA_HOME_21_X64"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          bash gradlew --no-daemon :app:testDebugUnitTest :app:compileDebugAndroidTestJavaWithJavac :app:lintDebug :app:assembleDebug
+      - name: Verify candidate without release credentials
+        if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+        working-directory: android
+        run: |
+          export JAVA_HOME="$JAVA_HOME_21_X64"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          bash gradlew --no-daemon :app:lintRelease :app:bundleRelease

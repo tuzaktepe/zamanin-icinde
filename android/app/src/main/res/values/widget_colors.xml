@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_text_primary">#F5F7FC</color>
+    <color name="widget_text_secondary">#CBD5E7</color>
+    <color name="widget_accent_time">#AFCBFF</color>
+    <color name="widget_accent_birthday">#E7A6C8</color>
+    <color name="widget_planet_sun">#F0C75E</color>
+    <color name="widget_planet_ascendant">#C5AAE8</color>
+    <color name="widget_planet_moon">#D6E0F0</color>
+</resources>

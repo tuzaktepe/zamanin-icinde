@@ -1,0 +1,50 @@
+Component	Resolved debug version	Review rule	Local archive evidence
+androidx.activity:activity	1.11.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.annotation:annotation-experimental	1.4.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.annotation:annotation-jvm	1.8.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.appcompat:appcompat	1.7.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.appcompat:appcompat-resources	1.7.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.arch.core:core-common	2.2.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.arch.core:core-runtime	2.2.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.collection:collection-jvm	1.4.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.concurrent:concurrent-futures	1.1.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.coordinatorlayout:coordinatorlayout	1.3.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.core:core	1.17.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.core:core-ktx	1.17.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.core:core-splashscreen	1.2.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.core:core-viewtree	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.cursoradapter:cursoradapter	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.customview:customview	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.drawerlayout:drawerlayout	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.emoji2:emoji2	1.3.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.emoji2:emoji2-views-helper	1.3.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.fragment:fragment	1.8.9	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.interpolator:interpolator	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-common	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-livedata	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-livedata-core	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-process	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-runtime	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-viewmodel	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.lifecycle:lifecycle-viewmodel-savedstate	2.6.2	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.loader:loader	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.profileinstaller:profileinstaller	1.4.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+androidx.resourceinspection:resourceinspection-annotation	1.0.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.savedstate:savedstate	1.2.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.startup:startup-runtime	1.1.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.tracing:tracing	1.2.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.vectordrawable:vectordrawable	1.1.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.vectordrawable:vectordrawable-animated	1.1.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.versionedparcelable:versionedparcelable	1.1.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.viewpager:viewpager	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+androidx.webkit:webkit	1.14.0	Apache-2.0 candidate. Preserve license, notices, changes	Apache-2.0 text
+capacitor-android	Gradle project	See Capacitor package / generated plugin notices	Local module
+capacitor-cordova-android-plugins	Gradle project	See Capacitor package / generated plugin notices	Local module
+capacitor-local-notifications	Gradle project	See Capacitor package / generated plugin notices	Local module
+com.google.guava:listenablefuture	1.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+org.apache.cordova:framework	14.0.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+org.jetbrains.kotlin:kotlin-stdlib	2.0.21	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+org.jetbrains.kotlinx:kotlinx-coroutines-android	1.8.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm	1.8.1	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+org.jetbrains:annotations	23.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE
+org.jspecify:jspecify	1.0.0	Apache-2.0 candidate. Preserve license, notices, changes	Verify upstream POM and NOTICE

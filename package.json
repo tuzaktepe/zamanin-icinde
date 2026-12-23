@@ -1,0 +1,54 @@
+{
+  "name": "zamanin-icinde-html-onizleme",
+  "version": "0.6.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build",
+    "build:mobile": "vite build --config vite.mobile.config.ts",
+    "android:sync": "npm run build:mobile && cap sync android",
+    "typecheck": "tsc --noEmit",
+    "start": "vinext start",
+    "test": "npm run build && node --experimental-strip-types --test \"tests/*.test.*\"",
+    "test:focus": "node scripts/test-focus.mjs",
+    "test:astro": "npm run test:focus -- tests/foundation.test.mjs tests/astro.test.ts tests/planetarium.test.ts tests/planetarium-motion.test.mjs tests/current-sky.test.ts tests/daily-snapshot.test.ts tests/natal.test.ts tests/natal-timezone.test.ts",
+    "test:widget": "npm run test:focus -- tests/widget.test.ts tests/ux-polish.test.ts",
+    "lint": "eslint app tests",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.4.3",
+    "@capacitor/core": "^8.4.2",
+    "@capacitor/local-notifications": "^8.2.0",
+    "@swisseph/browser": "^1.3.1",
+    "astronomy-engine": "^2.0.3",
+    "drizzle-orm": "0.45.2",
+    "next": "16.5.3",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.4.2",
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.41",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.9",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.1.7",
+    "wrangler": "4.92.0"
+  },
+  "type": "module"
+}

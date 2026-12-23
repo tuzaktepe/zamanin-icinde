@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:gravity="start|center_vertical"
+    android:orientation="vertical"
+    android:padding="7dp">
+
+    <TextView android:includeFontPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/widget_date" android:maxLines="1" android:text="@string/widget_heading" android:textColor="@color/widget_accent_time" android:textSize="@dimen/widget_small_heading_text" android:textStyle="bold" />
+    <TextView android:includeFontPadding="false" android:id="@+id/widget_nearest_days" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1" android:text="@string/widget_empty" android:textColor="@color/widget_text_primary" android:textSize="@dimen/widget_small_primary_text" android:textStyle="bold" />
+    <TextView android:includeFontPadding="false" android:id="@+id/widget_nearest_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="2" android:paddingTop="1dp" android:text="@string/widget_empty_title" android:textColor="@color/widget_text_secondary" android:textSize="@dimen/widget_small_title_text" android:textStyle="bold" />
+    <LinearLayout android:id="@+id/widget_current_sky" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:orientation="vertical">
+        <TextView android:includeFontPadding="false" android:id="@+id/widget_sky_sun" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="@string/widget_sun" android:textColor="@color/widget_planet_sun" android:textSize="@dimen/widget_small_sky_primary_text" android:textStyle="bold" />
+        <TextView android:includeFontPadding="false" android:layout_marginTop="5dp" android:id="@+id/widget_sky_ascendant" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="@string/widget_asc" android:textColor="@color/widget_planet_ascendant" android:textSize="@dimen/widget_small_sky_secondary_text" />
+        <TextView android:includeFontPadding="false" android:layout_marginTop="5dp" android:id="@+id/widget_sky_moon" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="@string/widget_moon" android:textColor="@color/widget_planet_moon" android:textSize="@dimen/widget_small_sky_secondary_text" />
+    </LinearLayout>
+</LinearLayout>

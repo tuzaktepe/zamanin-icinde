@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="widget_small_heading_text">14sp</dimen>
+    <dimen name="widget_small_primary_text">26sp</dimen>
+    <dimen name="widget_small_title_text">17sp</dimen>
+    <dimen name="widget_small_sky_primary_text">17sp</dimen>
+    <dimen name="widget_small_sky_secondary_text">16sp</dimen>
+
+    <dimen name="widget_medium_date_text">15sp</dimen>
+    <dimen name="widget_medium_primary_text">19sp</dimen>
+    <dimen name="widget_medium_secondary_text">17sp</dimen>
+    <dimen name="widget_medium_sky_text">18sp</dimen>
+</resources>

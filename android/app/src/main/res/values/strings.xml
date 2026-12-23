@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Zamanın İçinde</string>
+    <string name="title_activity_main">Zamanın İçinde</string>
+    <string name="package_name">com.tuzaktepe.zamaninicinde</string>
+    <string name="custom_url_scheme">com.tuzaktepe.zamaninicinde</string>
+    <string name="widget_small_description">En yakın zaman, Güneş, yükselen ve Ay</string>
+    <string name="widget_medium_description">Bugünün zaman, doğum günü ve anlık gökyüzü özeti</string>
+    <string name="widget_today">BUGÜN</string>
+    <string name="widget_no_time">⌛  Henüz zaman yok</string>
+    <string name="widget_no_birthday">✦  Yaklaşan yok</string>
+    <string name="widget_sun">☉ Güneş</string>
+    <string name="widget_asc">AC Yükselen</string>
+    <string name="widget_moon">☽ Ay</string>
+    <string name="widget_heading">ZAMANIN İÇİNDE</string>
+    <string name="widget_empty">—</string>
+    <string name="widget_empty_title">Henüz zaman yok</string>
+</resources>
